@@ -4,8 +4,8 @@ Code for processing XMM-Newton PN data, generating exposure maps, searching for 
 
 ## Repository Structure
 - `Process/` Contains code for downloading and processing data
-- 'Search/' Contains the search algorithm
-- 'Filter/' Contains code for filtering candidates with catalogues 
+- `Search/` Contains the search algorithm
+- `Filter/` Contains code for filtering candidates with catalogues 
 - `fxts_data/obsids_csv_list/` — Observation ID lists used by the pipeline
 
 ## Data & Pipeline Notes
