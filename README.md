@@ -3,8 +3,10 @@
 Code for processing XMM-Newton PN data, generating exposure maps, searching for fast X-ray transient (FXT) candidates, and running statistical validation for my thesis.
 
 ## Repository Structure
-- `scripts/` or `code/` — Pipeline scripts and search/validation notebooks
-- `obsids_list_csv/` (or sample lists) — Observation ID lists used by the pipeline
+- `Process/` Contains code for downloading and processing data
+- 'Search/' Contains the search algorithm
+- 'Filter/' Contains code for filtering candidates with catalogues 
+- `fxts_data/obsids_csv_list/` — Observation ID lists used by the pipeline
 
 ## Data & Pipeline Notes
 Large archive products (PPS/ODF `.tar`/`.gz` files) and generated `.fits` products are excluded from this repository.
